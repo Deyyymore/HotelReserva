@@ -1,0 +1,14 @@
+C:\botcamp\projetos\HotelReserva\bin\Debug\net8.0\HotelReserva.exe
+C:\botcamp\projetos\HotelReserva\bin\Debug\net8.0\HotelReserva.deps.json
+C:\botcamp\projetos\HotelReserva\bin\Debug\net8.0\HotelReserva.runtimeconfig.json
+C:\botcamp\projetos\HotelReserva\bin\Debug\net8.0\HotelReserva.dll
+C:\botcamp\projetos\HotelReserva\bin\Debug\net8.0\HotelReserva.pdb
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.GeneratedMSBuildEditorConfig.editorconfig
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.AssemblyInfoInputs.cache
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.AssemblyInfo.cs
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.csproj.CoreCompileInputs.cache
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.dll
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\refint\HotelReserva.dll
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.pdb
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\HotelReserva.genruntimeconfig.cache
+C:\botcamp\projetos\HotelReserva\obj\Debug\net8.0\ref\HotelReserva.dll
